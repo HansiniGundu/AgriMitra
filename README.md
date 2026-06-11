@@ -178,23 +178,23 @@ npm start
 
 ### Home Page
 
-![Home Page](screenshots/home.jpeg)
+![Home Page](AgriMitra/screenshots/home.jpeg)
 
 ### Disease Detection
 
-![Disease Detection](screenshots/disease.jpeg)
+![Disease Detection](AgriMitra/screenshots/disease.jpeg)
 
 ### Mandi Price Prediction
 
-![Mandi Price Prediction](screenshots/mandi.png)
+![Mandi Price Prediction](AgriMitra/screenshots/mandi.png)
 
 ### Personalized Recommendations
 
-![Recommendations](screenshots/recommendation.jeg)
+![Recommendations](AgriMitra/screenshots/recommendation.jeg)
 
 ### AI Chat Assistant
 
-![AI Chat Assistant](screenshots/bot.jpeg)
+![AI Chat Assistant](AgriMitra/screenshots/bot.jpeg)
 ---
 
 ## Future Enhancements
