@@ -190,7 +190,7 @@ npm start
 
 ### Personalized Recommendations
 
-![Recommendations](AgriMitra/screenshots/recommendation.jeg)
+![Recommendations](AgriMitra/screenshots/recommendation.jpeg)
 
 ### AI Chat Assistant
 
